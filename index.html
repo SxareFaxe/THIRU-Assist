@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thiru - Thirukkural Virtual Assistant</title>
+    <link rel="stylesheet" href="{{ url_for('static',filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Thiru - Your Thirukkural Assistant</h1>
+        <div id="status" class="status-message">Initializing...</div>
+        <div id="conversation-log">
+            </div>
+        <div class="controls">
+            <button id="startButton">Start Listening</button>
+            <button id="stopButton" disabled>Stop Listening</button>
+            <p>Say: "Hey Thirukkural" to activate (if hotword enabled)</p>
+            <p>Or click 'Start Listening' to manually activate.</p>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.0.0/socket.io.js"></script>
+    <script src="{{ url_for('static', filename='script.js') }}></script>
+</body>
+</html>

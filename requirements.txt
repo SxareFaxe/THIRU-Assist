@@ -1,0 +1,30 @@
+Flask
+Flask-SocketIO
+python-socketio[client]
+eventlet # For SocketIO async server
+pyaudio # For microphone input (if running locally)
+numpy
+scipy
+datasets
+transformers
+torch # Or tensorflow, depending on your ASR/TTS models
+sentencepiece # Often a dependency for transformer models
+soundfile # For audio file handling
+langdetect # For simple language detection (optional)
+
+# For Hotword Detection (Picovoice Porcupine)
+pvporcupine==1.9.5 # Specific version might be needed, check Picovoice docs
+pvcobra==1.2.0 # For Voice Activity Detection (VAD) - optional but recommended
+pvrecorder==1.2.0 # For audio recording - alternative to PyAudio
+
+# For Tamil ASR (Whisper)
+openai-whisper
+
+# For Tamil TTS (Coqui-TTS - simplified approach, or cloud API)
+# You might need to install coqui-tts directly or use a cloud solution for better voices.
+# For local simple TTS:
+gTTS # Google Text-to-Speech (online, but simple)
+
+# For better quality/local TTS, consider:
+# pip install TTS # Coqui-TTS if you want to use it locally. Installation can be tricky.
+# You'd need to download specific Tamil models for Coqui-TTS.

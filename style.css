@@ -1,0 +1,102 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.container {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    width: 100%;
+    max-width: 700px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+h1 {
+    color: #2c3e50;
+    margin-bottom: 25px;
+    font-size: 2.2em;
+}
+
+.status-message {
+    background-color: #e0f2f7;
+    color: #2196f3;
+    padding: 12px 20px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    font-size: 1.1em;
+    font-weight: bold;
+}
+
+#conversation-log {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    min-height: 200px;
+    max-height: 400px;
+    overflow-y: auto;
+    text-align: left;
+    margin-bottom: 25px;
+    background-color: #fafafa;
+}
+
+.user-message {
+    background-color: #e3f2fd;
+    padding: 10px 15px;
+    border-radius: 15px;
+    margin-bottom: 10px;
+    align-self: flex-end;
+    font-size: 0.95em;
+    color: #1a237e;
+}
+
+.assistant-message {
+    background-color: #e8f5e9;
+    padding: 10px 15px;
+    border-radius: 15px;
+    margin-bottom: 10px;
+    align-self: flex-start;
+    font-size: 0.95em;
+    color: #2e7d32;
+}
+
+.controls {
+    margin-top: 20px;
+}
+
+button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.1em;
+    margin: 0 10px;
+    transition: background-color 0.3s ease;
+}
+
+button:hover:not(:disabled) {
+    background-color: #45a049;
+}
+
+button:disabled {
+    background-color: #a5d6a7;
+    cursor: not-allowed;
+}
+
+p {
+    font-size: 0.9em;
+    color: #666;
+    margin-top: 15px;
+}
